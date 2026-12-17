@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Jefferson E. Toribio</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="map.css">
+</head>
+
+<body class="contact-bg">
+
+    <!-- Navigation -->
+    <div class="page-hero">
+        <nav>
+            <a href="../index.html" class="logo" aria-label="Jefferson E. Toribio home">JT</a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Page Banner -->
+        <div class="page-banner">
+            <h1>Contact Me</h1>
+            <p>Reach out anytime for collaborations, feedback, or project inquiries.</p>
+        </div>
+
+        <!-- Contact Links -->
+        <section>
+            <h2>Get In Touch</h2>
+            <p class="subtext">Click the phone button below to copy my number to your clipboard, or connect via email
+                and GitHub.</p>
+
+            <div class="contact-links">
+                <button type="button" class="contact-btn" onclick="copyText(this, '09917380214', 'Phone Copied!')">
+                    Phone: 09917380214
+                </button>
+
+                <div class="contact-btn-group">
+                    <a href="mailto:toribiojefferson844@gmail.com" class="contact-btn-main">
+                        Email: toribiojefferson844@gmail.com
+                    </a>
+                </div>
+
+                <a href="https://github.com/bidamm" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                    GitHub: Bidamm
+                </a>
+            </div>
+        </section>
+
+        <!-- Location & Interactive Map -->
+        <section>
+            <h2>Location &amp; Status</h2>
+            <ul class="clean-list">
+                <li><strong>Location:</strong> Plantation Central, Camp Phillips, Agusan Canyon, Bukidnon, Philippines</li>
+                <li><strong>Academic Year:</strong> 2nd Year BSIT Student (2026)</li>
+                <li><strong>Availability:</strong> Open to student collaborations, web design practice, and software
+                    projects</li>
+            </ul>
+
+            <div class="map-widget">
+                <h3>Nearby Places Around Camp Phillips</h3>
+                <p>Search by name, choose from the dropdown, or click any colored pin on the map.</p>
+
+                <div class="map-legend">
+                    <span class="legend-home"><i class="legend-dot home-marker"></i> My Home</span>
+                    <span><i class="legend-dot school-marker"></i> School</span>
+                    <span><i class="legend-dot food-marker"></i> Food &amp; Dining</span>
+                    <span><i class="legend-dot church-marker"></i> Church</span>
+                    <span><i class="legend-dot store-marker"></i> Stores</span>
+                    <span><i class="legend-dot venue-marker"></i> Venues &amp; Arena</span>
+                    <span><i class="legend-dot police-marker"></i> Police Station</span>
+                    <span><i class="legend-dot fire-marker"></i> Fire Station</span>
+                </div>
+
+                <div class="search-container">
+                    <div class="search-input-wrap">
+                        <input type="search" id="locationSearch" placeholder="Search pinned locations..."
+                            aria-label="Search pinned locations" autocomplete="off">
+                        <div id="searchResults" class="search-results"></div>
+                    </div>
+                    <button id="clearSearch" type="button">Clear</button>
+                </div>
+
+                <div class="dropdown-container">
+                    <label for="locationDropdown">Select a pinned location:</label>
+                    <select id="locationDropdown">
+                        <option value="">Show all locations</option>
+                    </select>
+                </div>
+
+                <div id="mymap" aria-label="Map of pinned locations"></div>
+
+                <div class="map-controls">
+                    <button id="zoomOutBtn" type="button">Zoom Out</button>
+                    <button id="showAllBtn" type="button">Show All Locations</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button id="backToTop" title="Back to top">&uarr;</button>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jefferson E. Toribio &bull; BSIT Portfolio &bull; Background: <a
+                href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1920&amp;q=85"
+                target="_blank" rel="noopener noreferrer">Unsplash photo</a></p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="map.js"></script>
+    <script src="../script.js"></script>
+
+</body>
+
+</html>
